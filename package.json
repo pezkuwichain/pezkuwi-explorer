@@ -15,7 +15,7 @@
     "screens": "playwright test -c playwright.screens.config.ts"
   },
   "dependencies": {
-    "@pezkuwi/api": "16.5.39",
+    "@pezkuwi/api": "16.5.41",
     "@pezkuwi/extension-dapp": "0.62.27",
     "@pezkuwi/keyring": "14.0.26",
     "@pezkuwi/util": "14.0.26",
